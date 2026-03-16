@@ -1,0 +1,35 @@
+# 敏感信息 - 包含 API tokens
+settings.json
+settings.local.json
+
+# 会话历史和缓存
+history.jsonl
+stats-cache.json
+cache/
+*/cache/
+
+# 项目特定数据（可能包含敏感信息）
+projects/
+session-env/
+sessions/
+file-history/
+shell-snapshots/
+plans/
+todos/
+tasks/
+
+# 调试和临时文件
+debug/
+backups/
+downloads/
+paste-cache/
+ide/
+
+# 统计数据
+statsig/
+
+# 插件目录（包含真实路径和运行时状态）
+plugins/
+
+# Git 自身
+.git/
